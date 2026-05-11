@@ -1,0 +1,14 @@
+{
+  "name": "live-script-landing-page",
+  "version": "1.0.0",
+  "description": "Live Script Service Landing Page",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [],
+  "author": "Eb The Mogul",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  }
+}
